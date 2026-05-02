@@ -2,7 +2,7 @@ package com.victor1669.heranca;
 
 public class Estagiario extends Funcionario {
 
-    private int horasTrabalhadas;
+    private final int horasTrabalhadas;
 
     public Estagiario(String nome, double salario, int horasTrabalhadas) {
         super(nome, salario);

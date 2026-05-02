@@ -1,7 +1,7 @@
 package com.victor1669.heranca;
 
 public class Gerente extends Funcionario {
-    private double bonus;
+    private final double bonus;
     
     
     public Gerente(String nome, double salario, double bonus) {

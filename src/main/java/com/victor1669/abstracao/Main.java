@@ -9,13 +9,10 @@ public class Main {
             new Quadrado("Quadrado", 30)
         };
 
-        for (int i = 0; i < formas.length; i++) {
-            Forma forma = formas[i];
-
+        for (Forma forma : formas) {
             forma.exibirInfo();
             forma.calcularArea();
             forma.calcularPerimetro();
-
         }
     }
 }

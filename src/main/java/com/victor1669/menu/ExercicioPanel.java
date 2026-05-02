@@ -4,8 +4,8 @@ import javax.swing.*;
 import java.awt.*;
 
 public class ExercicioPanel extends JPanel {
-    private JLabel label;
-    private JButton button;
+    private final JLabel label;
+    private final JButton button;
 
     public ExercicioPanel(String labelText, String buttonText) {
         final int PANEL_WIDTH = 150;

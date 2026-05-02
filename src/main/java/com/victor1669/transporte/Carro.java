@@ -1,4 +1,4 @@
-package com.victor1669.polimorfismo;
+package com.victor1669.transporte;
 
 public class Carro extends Transporte {
     @Override
